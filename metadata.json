@@ -1,0 +1,5 @@
+{
+  "name": "HeartBalance",
+  "description": "A holistic health tracking application focused on managing blood pressure and blood sugar through daily protocols and routines.",
+  "requestFramePermissions": []
+}
